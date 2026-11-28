@@ -9,7 +9,7 @@ ARG GLAB_VERSION=1.130.0
 # renovate: datasource=pypi depName=uv
 ARG UV_VERSION=0.13.9
 # renovate: datasource=git-refs depName=gitlab-mcp packageName=https://github.com/major/gitlab-mcp branch=main
-ARG GITLAB_MCP_REF=6c63c6d9143ea9c1ac1ac9e6d017fd0d091c84da
+ARG GITLAB_MCP_REF=3c0acee341e4e3ef969875f7d4f1eb16ab748722
 # renovate: datasource=git-refs depName=jira-mcp packageName=https://github.com/major/jira-mcp branch=main
 ARG JIRA_MCP_REF=ab79a352a798e9c685b4ca4be12ae97af0eb81c9
 
