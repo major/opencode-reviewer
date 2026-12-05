@@ -1,4 +1,4 @@
-FROM registry.fedoraproject.org/fedora:44@sha256:35036f314b7d769954e74e628cadd54c54d7ae90ecf9cb0974aea1a2a92be1b1
+FROM registry.fedoraproject.org/fedora:44@sha256:9d1f283ffdc69d178a94530f56aa5933c87179e457cfbd626c76ea5ca80546a1
 
 # renovate: datasource=npm depName=@opencode/cli
 ARG OPENCODE_VERSION=2.3.2
