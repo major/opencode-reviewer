@@ -11,7 +11,7 @@ ARG UV_VERSION=0.13.9
 # renovate: datasource=git-refs depName=gitlab-mcp packageName=https://github.com/major/gitlab-mcp branch=main
 ARG GITLAB_MCP_REF=0ef2f8111aaa8d07318df19a13524c9f491e9da5
 # renovate: datasource=git-refs depName=jira-mcp packageName=https://github.com/major/jira-mcp branch=main
-ARG JIRA_MCP_REF=6e18355d9e4da733ea97dc110c9faec611c18dcd
+ARG JIRA_MCP_REF=ac0027a0420be44fa1b65983caa08dab5b9d56ce
 
 ENV SHELL=/bin/bash \
     PATH=/home/opencode/.venv/bin:/home/opencode/.opencode/bin:${PATH}
