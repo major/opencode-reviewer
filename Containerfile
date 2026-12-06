@@ -3,7 +3,7 @@ FROM registry.fedoraproject.org/fedora:44@sha256:9d1f283ffdc69d178a94530f56aa593
 # renovate: datasource=npm depName=@opencode/cli
 ARG OPENCODE_VERSION=2.4.2
 # renovate: datasource=github-releases depName=cli/cli
-ARG GH_VERSION=2.105.0
+ARG GH_VERSION=2.106.0
 # renovate: datasource=gitlab-releases depName=gitlab-org/cli
 ARG GLAB_VERSION=1.131.0
 # renovate: datasource=pypi depName=uv
