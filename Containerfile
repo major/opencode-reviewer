@@ -5,7 +5,7 @@ ARG OPENCODE_VERSION=2.4.2
 # renovate: datasource=github-releases depName=cli/cli
 ARG GH_VERSION=2.106.0
 # renovate: datasource=gitlab-releases depName=gitlab-org/cli
-ARG GLAB_VERSION=1.131.0
+ARG GLAB_VERSION=1.133.0
 # renovate: datasource=pypi depName=uv
 ARG UV_VERSION=0.13.10
 # renovate: datasource=git-refs depName=gitlab-mcp packageName=https://github.com/major/gitlab-mcp branch=main
