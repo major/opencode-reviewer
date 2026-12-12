@@ -1,7 +1,7 @@
 FROM registry.fedoraproject.org/fedora:44@sha256:b08ebb1314a1e7e7b5bd967eacba8d2958497a757d4ced79578ae78436d220ab
 
 # renovate: datasource=npm depName=@opencode/cli
-ARG OPENCODE_VERSION=2.4.3
+ARG OPENCODE_VERSION=2.4.5
 # renovate: datasource=github-releases depName=cli/cli
 ARG GH_VERSION=2.106.0
 # renovate: datasource=gitlab-releases depName=gitlab-org/cli
